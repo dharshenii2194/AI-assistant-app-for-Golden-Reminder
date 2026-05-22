@@ -1,0 +1,6 @@
+{
+  "name": "Golden Reminder",
+  "description": "An accessibility-first AI scheduling and medication assistant tailored for senior citizens, featuring voice control, real-time caregiver tracking, and predictive routine optimization.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
